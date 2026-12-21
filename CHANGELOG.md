@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.3.1](https://github.com/daiv05/vynta/compare/vynta-app-v1.3.0...vynta-app-v1.3.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update vulnerable npm dependencies ([4448038](https://github.com/daiv05/vynta/commit/4448038d011b7630bfc34021efd4bcbf2888091e))
+* **deps:** update vulnerable Rust crates in Cargo.lock ([e089f6d](https://github.com/daiv05/vynta/commit/e089f6d3826aa6f617646c75019a6e2ae1710777))
+* **security:** add security headers for web build and harden Tauri CSP ([1f3767a](https://github.com/daiv05/vynta/commit/1f3767a26bc382b1ecad0080e686bcfb94309af8))
+* **security:** dependency upgrades, security headers and CI hardening ([ff9db20](https://github.com/daiv05/vynta/commit/ff9db20f3bfe4f2da62eac6d9f62c111f6271663))
+
 ## [1.3.0](https://github.com/daiv05/vynta/compare/vynta-app-v1.2.0...vynta-app-v1.3.0) (2026-07-29)
 
 
